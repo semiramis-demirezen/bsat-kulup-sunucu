@@ -46,6 +46,14 @@ Cron ile betiğin her 5 dakikada bir çalışmasını sağladım.
 Yeni bir duyuru ekleyerek otomatik güncellemeyi test ettim.
 Sonuçları kanitlar/4-cron.txt dosyasına kaydettim.
 
+## Adım 5 - Ağ Kontrolü
+
+ss ve grep komutları ile sunucunun 8027 numaralı
+TCP portunu dinlediğini kontrol ettim.
+curl komutu ile HTTP 200 OK yanıtını aldım.
+Kulüp sayfasını tarayıcıda açarak duyuruları kontrol ettim.
+Sonuçları kanitlar/5-ag.txt dosyasına kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

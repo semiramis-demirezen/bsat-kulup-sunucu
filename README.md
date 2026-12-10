@@ -26,6 +26,16 @@ chown ile klasörün sahibini ve grubunu değiştirdim.
 chmod ile klasörün izinlerini 775 olarak ayarladım.
 Sonuçları kanitlar/2-klasor.txt dosyasına kaydettim.
 
+## Adım 3 - Web Sunucusu
+
+apt komutu ile Nginx web sunucusunu kurdum.
+systemctl ile servisin çalışma durumunu kontrol ettim.
+Nginx ayar dosyasında portu 8027, sayfa dizinini
+/srv/kulup olarak değiştirdim.
+nginx -t komutu ile ayarları test ettim.
+Servisi yeniden başlattım ve otomatik başlatmayı etkinleştirdim.
+Servis durumunu ve ayar dosyasını kanitlar klasörüne kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

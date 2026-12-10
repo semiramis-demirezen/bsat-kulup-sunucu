@@ -63,6 +63,15 @@ IP adreslerini, istek yöntemlerini, tarihleri ve
 HTTP yanıt kodlarını kontrol ettim.
 Sonuçları kanitlar/6-gunluk.txt dosyasına kaydettim.
 
+## Adım 7 - Yedekleme
+
+Ev dizinimde yedek klasörünü oluşturdum.
+tar komutu ile /srv/kulup klasörünü sıkıştırılmış
+ve tarihli bir arşiv olarak yedekledim.
+date komutu ile arşivin adını otomatik oluşturdum.
+Arşivin içeriğini çıkarmadan kontrol ettim.
+Sonuçları kanitlar/7-yedek.txt dosyasına kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

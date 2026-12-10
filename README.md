@@ -36,6 +36,16 @@ nginx -t komutu ile ayarları test ettim.
 Servisi yeniden başlattım ve otomatik başlatmayı etkinleştirdim.
 Servis durumunu ve ayar dosyasını kanitlar klasörüne kaydettim.
 
+## Adım 4 - Duyuru Betiği ve Cron
+
+duyurular.txt dosyasında kulüp duyurularını oluşturdum.
+Bash betiği ile duyuru sayısını ve güncelleme tarihini
+alarak HTML sayfası oluşturdum.
+chmod ile betiğe çalıştırma izni verdim.
+Cron ile betiğin her 5 dakikada bir çalışmasını sağladım.
+Yeni bir duyuru ekleyerek otomatik güncellemeyi test ettim.
+Sonuçları kanitlar/4-cron.txt dosyasına kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

@@ -1,0 +1,4 @@
+12 Aralık: Yapay zekâ ve görüntü işleme atölyesi
+15 Aralık: Linux ve açık kaynak teknolojileri semineri
+18 Aralık: Robotik ve gömülü sistemler proje buluşması
+21 Aralık: Python ile veri analizi atölyesi

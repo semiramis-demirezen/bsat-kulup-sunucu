@@ -74,6 +74,9 @@ Sonuçları kanitlar/7-yedek.txt dosyasına kaydettim.
 
 ## Yapay Zekâ Kullanımı
 
-Komutların kullanımını öğrenmek, terminal çıktılarını
-yorumlamak ve karşılaştığım hataları anlamak için
-ChatGPT'den yararlandım.
+Komutların kullanımını öğrenmek, betikteki eksik kısımları tamamlamak,
+karşılaştığım hataları çözmek ve terminal çıktılarını yorumlamak için 
+ChatGPT'den destek aldım. Kurulumları, dosya düzenlemelerini, komutların 
+uygulanmasını ve GitHub işlemlerini kendi bilgisayarımda gerçekleştirdim. 
+Her adımda kullandığım komutların ne işe yaradığını öğrenmeye ve elde ettiğim  
+sonuçları anlamaya çalıştım.

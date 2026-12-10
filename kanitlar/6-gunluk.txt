@@ -1,0 +1,10 @@
+Dec 10 20:25:07 ai systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 10 20:25:07 ai systemd[1]: nginx.service: Deactivated successfully.
+Dec 10 20:25:07 ai systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 10 20:25:07 ai systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 10 20:25:07 ai systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [10/Dec/2026:20:41:02 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+127.0.0.1 - - [10/Dec/2026:20:41:24 +0300] "GET / HTTP/1.1" 200 347 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:155.0) Gecko/20100101 Firefox/155.0"
+127.0.0.1 - - [10/Dec/2026:20:41:24 +0300] "GET /favicon.ico HTTP/1.1" 404 134 "http://localhost:8027/" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:155.0) Gecko/20100101 Firefox/155.0"
+::1 - - [10/Dec/2026:20:43:08 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [10/Dec/2026:20:46:37 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"

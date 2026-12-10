@@ -54,6 +54,15 @@ curl komutu ile HTTP 200 OK yanıtını aldım.
 Kulüp sayfasını tarayıcıda açarak duyuruları kontrol ettim.
 Sonuçları kanitlar/5-ag.txt dosyasına kaydettim.
 
+## Adım 6 - Sistem Günlükleri
+
+journalctl komutu ile Nginx servisinin son 5 günlük
+kaydını inceledim.
+tail komutu ile erişim günlüğünün son 5 satırını aldım.
+IP adreslerini, istek yöntemlerini, tarihleri ve
+HTTP yanıt kodlarını kontrol ettim.
+Sonuçları kanitlar/6-gunluk.txt dosyasına kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

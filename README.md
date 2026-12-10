@@ -17,6 +17,15 @@ free, df, nproc ve ip komutları ile bilgisayarın
 bellek, disk, işlemci ve ağ bilgilerini inceledim.
 Çıktıları kanitlar/1-makine.txt dosyasına kaydettim.
 
+## Adım 2 - Kulüp Klasörü
+
+groupadd komutu ile kulup grubunu oluşturdum.
+usermod komutu ile kendi kullanıcımı gruba ekledim.
+/srv/kulup klasörünü oluşturdum.
+chown ile klasörün sahibini ve grubunu değiştirdim.
+chmod ile klasörün izinlerini 775 olarak ayarladım.
+Sonuçları kanitlar/2-klasor.txt dosyasına kaydettim.
+
 ## Yapay Zekâ Kullanımı
 
 Komutların kullanımını öğrenmek, terminal çıktılarını

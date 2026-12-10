@@ -1,0 +1,2 @@
+drwxrwxr-x 2 semiramis kulup 4096 Dec 10 19:52 /srv/kulup
+kulup:x:1001:semiramis
